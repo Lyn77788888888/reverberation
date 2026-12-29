@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-view="digital">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>互動體驗｜殘響：粒子記憶</title>
+  <meta name="description" content="三個培養皿、一個手勢：認識黏菌靠近、散開、退開與加速的四種回應。">
+  <meta name="author" content="賴彥霖">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <script src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand">殘響：粒子記憶</a>
+      <nav class="site-nav" aria-label="主選單">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link">首頁</a></li>
+          <li><a href="concept.html" class="nav-link">作品概念</a></li>
+          <li><a href="experience.html" class="nav-link active" aria-current="page">互動體驗</a></li>
+          <li><a href="exhibition.html" class="nav-link">展覽資訊</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="view-switch">換成寫實觀看</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="開啟選單" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <h1>互動體驗</h1>
+        <p class="lead">把手伸到培養皿上方，然後等一下。三個培養皿會用不同的方式回答你。</p>
+      </div>
+    </section>
+
+    <section class="section section-first">
+      <div class="container">
+        <h2>手的四種回應</h2>
+        <div class="filters" role="group" aria-label="依培養皿篩選">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" class="filter-btn" data-filter="a" aria-pressed="false">A 木頭</button>
+          <button type="button" class="filter-btn" data-filter="b" aria-pressed="false">B 鐵鏽</button>
+          <button type="button" class="filter-btn" data-filter="c" aria-pressed="false">C 岩石</button>
+        </div>
+        <div class="reactions">
+          <article class="reaction" data-category="a" id="dish-a">
+            <button type="button" class="zoom" data-full="img/a-near.jpg" aria-label="放大圖片：伸手，牠就靠過來">
+              <img class="round" src="img/a-near.jpg" width="900" height="900" alt="綠色黏菌朝手的位置聚集" loading="lazy">
+            </button>
+            <div>
+              <p class="specimen specimen-a">培養皿 A　木頭</p>
+              <h3>伸手，牠就靠過來</h3>
+              <p>手的位置變成養分，黏菌慢慢朝手生長，聚到手的周圍。</p>
+              <p class="aside">你給了，牠不會馬上回答。</p>
+            </div>
+          </article>
+          <article class="reaction" data-category="a">
+            <button type="button" class="zoom" data-full="img/a-scatter.jpg" aria-label="放大圖片：揮太快，牠就散開">
+              <img class="round" src="img/a-scatter.jpg" width="900" height="900" alt="綠色黏菌的網被震散成碎塊" loading="lazy">
+            </button>
+            <div>
+              <p class="specimen specimen-a">培養皿 A　木頭</p>
+              <h3>揮太快，牠就散開</h3>
+              <p>手揮得太快，長好的網會被震散，同時響起一聲黏稠的碎散聲。</p>
+              <p class="aside">越急，越得不到回應。</p>
+            </div>
+          </article>
+          <article class="reaction" data-category="b" id="dish-b">
+            <button type="button" class="zoom" data-full="img/b-retreat.jpg" aria-label="放大圖片：伸手，牠就退開">
+              <img class="round" src="img/b-retreat.jpg" width="900" height="900" alt="藍色黏菌從手的光點周圍退開" loading="lazy">
+            </button>
+            <div>
+              <p class="specimen specimen-b">培養皿 B　鐵鏽</p>
+              <h3>伸手，牠就退開</h3>
+              <p>手帶來的光讓黏菌後退。手一直在，牠就一直退；手離開，牠才慢慢長回來。</p>
+              <p class="aside">觀眾會不會選擇等待？</p>
+            </div>
+          </article>
+          <article class="reaction" data-category="c" id="dish-c">
+            <button type="button" class="zoom" data-full="img/c-fast.jpg" aria-label="放大圖片：伸手，時間加速">
+              <img class="round" src="img/c-fast.jpg" width="900" height="900" alt="洋紅色黏菌在手的周圍快速生長" loading="lazy">
+            </button>
+            <div>
+              <p class="specimen specimen-c">培養皿 C　岩石</p>
+              <h3>伸手，時間加速</h3>
+              <p>手伸進來，黏菌的時間被壓縮到 12 倍速，計時器和音樂節奏也跟著變快。</p>
+              <p class="aside">觀眾親手壓縮了牠要花數小時的生長。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section views">
+      <div class="container">
+        <h2>按一下，換一種觀察方式</h2>
+        <p class="lead">展場桌面有一顆實體按鈕，這個網站也有。按下去，整個網站會跟著換。</p>
+        <div class="view-stage">
+          <span class="dish-view">
+            <img class="img-digital" src="img/dish-a-digital.jpg" width="600" height="600" alt="培養皿 A" loading="lazy">
+            <img class="img-organic" src="img/dish-a-organic.jpg" width="600" height="600" alt="" loading="lazy">
+          </span>
+          <span class="dish-view">
+            <img class="img-digital" src="img/dish-b-digital.jpg" width="600" height="600" alt="培養皿 B" loading="lazy">
+            <img class="img-organic" src="img/dish-b-organic.jpg" width="600" height="600" alt="" loading="lazy">
+          </span>
+          <span class="dish-view">
+            <img class="img-digital" src="img/dish-c-digital.jpg" width="600" height="600" alt="培養皿 C" loading="lazy">
+            <img class="img-organic" src="img/dish-c-organic.jpg" width="600" height="600" alt="" loading="lazy">
+          </span>
+        </div>
+        <p class="view-action"><button type="button" class="button view-switch">換成寫實觀看</button></p>
+        <div class="two-col">
+          <article>
+            <h3>白底：數位的時間</h3>
+            <p>規律的節拍、乾淨的介面、計時器一直在跑。像盯著螢幕，什麼都想一秒就有反應。</p>
+          </article>
+          <article>
+            <h3>寫實：生物的時間</h3>
+            <p>音樂變慢，像水滴一樣不規則。木頭、鐵鏽、岩石本身就是時間留下的痕跡。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>戴上耳機，聽見自己做了什麼</h2>
+        <dl class="sounds">
+          <div>
+            <dt>白底的音樂</dt>
+            <dd><strong>A 大調，80 BPM</strong>規律、像時鐘一樣的琶音。</dd>
+          </div>
+          <div>
+            <dt>寫實的音樂</dt>
+            <dd><strong>A 小調，50 BPM</strong>稀疏、不規則的水滴般音符。</dd>
+          </div>
+          <div>
+            <dt>手的回應</dt>
+            <dd><strong>四種互動聲音</strong>A 是濕黏的流動聲，B 是吸氣縮回，揮太快會有碎散聲，C 讓節奏變快。</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>《殘響：粒子記憶》<br>世新大學圖文傳播學系　賴彥霖 © 2026</p>
+      <p><a href="https://lyn77788888888.github.io/">回到賴彥霖的個人履歷</a></p>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" id="toTop" aria-label="回到頁面頂端">↑</button>
+</body>
+</html>

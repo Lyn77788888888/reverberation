@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-view="digital">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>展覽資訊｜殘響：粒子記憶</title>
+  <meta name="description" content="《殘響：粒子記憶》展出時間、地點、觀察箱設計與常見問題。">
+  <meta name="author" content="賴彥霖">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <script src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="brand">殘響：粒子記憶</a>
+      <nav class="site-nav" aria-label="主選單">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link">首頁</a></li>
+          <li><a href="concept.html" class="nav-link">作品概念</a></li>
+          <li><a href="experience.html" class="nav-link">互動體驗</a></li>
+          <li><a href="exhibition.html" class="nav-link active" aria-current="page">展覽資訊</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="view-switch">換成寫實觀看</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="開啟選單" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <h1>展覽資訊</h1>
+        <dl class="facts">
+          <div><dt>日期</dt><dd>2027.01.07</dd></div>
+          <div><dt>時間</dt><dd>10:00－17:00</dd></div>
+          <div><dt>地點</dt><dd>世新大學 LVS 攝影棚</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section section-first">
+      <div class="container">
+        <h2>展架上的黑布觀察箱</h2>
+        <div class="booth">
+          <button type="button" class="zoom" data-full="img/booth.jpg" aria-label="放大觀察箱結構圖">
+            <img src="img/booth.jpg" width="1100" height="985" alt="觀察箱結構圖，展架寬 120 公分、深 60 公分、高 180 公分，桌面高 80 公分，圖上標示 01 到 08 的部位" loading="lazy">
+          </button>
+          <ol class="parts">
+            <li><strong>投影機與鏡頭</strong>吊在中間橫桿，從上往下投影；鏡頭在旁邊追蹤手。</li>
+            <li><strong>黑布觀察箱</strong>黑布包住上方和三面，擋掉展場的環境光。</li>
+            <li><strong>立體培養皿投影面</strong>白色珍珠板，蓋上挖洞的黑板與透明 PVC 圈。</li>
+            <li><strong>實體按鈕</strong>手按一下，切換兩種觀看方式。</li>
+            <li><strong>耳機</strong>聲音只給正在互動的人，不干擾鄰近展位。</li>
+            <li><strong>前方開口</strong>觀眾從這裡伸手、往下看培養皿。</li>
+            <li><strong>筆電</strong>放在展架右後方的高凳上，外面用黑布圍住。</li>
+            <li><strong>A2 海報</strong>貼在觀察箱右側黑布外，約眼睛高度。</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container outputs">
+        <button type="button" class="zoom" data-full="img/poster.jpg" aria-label="放大 A2 海報">
+          <img src="img/poster.jpg" width="1000" height="1415" alt="《殘響：粒子記憶》海報，綠色黏菌網絡橫跨白色牆面與木紋培養皿" loading="lazy">
+        </button>
+        <div>
+          <h2>展出的東西</h2>
+          <h3>互動影像裝置</h3>
+          <p>三個培養皿的即時互動，搭配觀察箱、按鈕與耳機。</p>
+          <h3>A2 海報</h3>
+          <p>42 × 59.4 公分。白底亮面的黏菌網絡，搭配木頭培養皿與標題。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>常見問題</h2>
+        <div class="faq">
+          <div class="faq-item">
+            <h3><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq1">這是真的黏菌嗎？</button></h3>
+            <div class="faq-answer" id="faq1"><p>不是。培養皿裡的黏菌是用 TouchDesigner 即時運算的影像，生長方式參考真實黏菌找養分的行為。</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq2">手需要碰到培養皿嗎？</button></h3>
+            <div class="faq-answer" id="faq2"><p>不需要。把手伸到培養皿上方就可以，鏡頭會追蹤手的位置。</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq3">為什麼牠沒有馬上反應？</button></h3>
+            <div class="faq-answer" id="faq3"><p>因為牠照自己的時間生長。先讓手停在培養皿上方，慢慢等；揮得太快，已經長好的網反而會散開。</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq4">一定要戴耳機嗎？</button></h3>
+            <div class="faq-answer" id="faq4"><p>建議戴上。手的每個動作都有對應的聲音，不用看說明，聽聲音就知道自己做了什麼。</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-question" aria-expanded="false" aria-controls="faq5">沒有人的時候，作品會停下來嗎？</button></h3>
+            <div class="faq-answer" id="faq5"><p>不會。黏菌會照自己的節奏繼續生長；150 秒沒人靠近就重新長出來，但前一位觀眾留下的軌跡會保留。</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>《殘響：粒子記憶》<br>世新大學圖文傳播學系　賴彥霖 © 2026</p>
+      <p><a href="https://lyn77788888888.github.io/">回到賴彥霖的個人履歷</a></p>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" id="toTop" aria-label="回到頁面頂端">↑</button>
+</body>
+</html>
